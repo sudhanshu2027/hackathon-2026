@@ -1,0 +1,191 @@
+/* ===============================
+   🌍 GLOBAL BASE STYLES
+   =============================== */
+body {
+  padding-top: 80px;              /* Prevent content from hiding under navbar */
+  margin: 0;
+  background-color: #f8f9fa;
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  scroll-behavior: smooth;
+  color: #212529;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5 {
+  font-weight: 600;
+  color: #111;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ===============================
+   🌈 BUTTONS & INTERACTIONS
+   =============================== */
+.btn-primary {
+  background: linear-gradient(90deg, #007bff, #6610f2);
+  border: none;
+  transition: all 0.3s ease;
+  color: white;
+  font-weight: 500;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #6610f2, #007bff);
+  transform: scale(1.03);
+}
+
+.btn-success {
+  background: linear-gradient(90deg, #00b09b, #96c93d);
+  border: none;
+  color: white;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+  background: linear-gradient(90deg, #96c93d, #00b09b);
+  transform: scale(1.05);
+}
+
+.btn-danger {
+  background: #e63946;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-danger:hover {
+  background: #d90429;
+  transform: scale(1.05);
+}
+
+/* ===============================
+   ✨ CARD & SECTION POLISH
+   =============================== */
+.card {
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.section-title {
+  border-left: 5px solid #007bff;
+  padding-left: 10px;
+  font-weight: 700;
+  color: #343a40;
+  margin-bottom: 20px;
+}
+
+/* Alerts */
+.alert-info {
+  background-color: #e3f2fd;
+  color: #0d47a1;
+  border-left: 4px solid #2196f3;
+}
+
+/* ===============================
+   🧭 NAVBAR STYLES
+   =============================== */
+.custom-navbar {
+  background: #1e1e2f;
+  backdrop-filter: blur(6px);
+  transition: background 0.3s ease, box-shadow 0.3s ease, padding 0.3s ease;
+  z-index: 1020;
+}
+
+/* Shrink effect on scroll (optional if JS added later) */
+.custom-navbar.scrolled {
+  background: rgba(30, 30, 47, 0.95);
+  padding: 6px 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Brand */
+.brand-text {
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-size: 1.3rem;
+}
+
+.year-gradient {
+  background: linear-gradient(90deg, #007bff, #6610f2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+}
+
+.logo-icon {
+  color: #00b4d8;
+  transition: transform 0.3s ease;
+}
+
+.logo-icon:hover {
+  transform: rotate(20deg) scale(1.2);
+}
+
+/* Nav links */
+.nav-link {
+  color: #ddd !important;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+  margin: 0 6px;
+}
+
+.nav-link:hover {
+  color: #0dcaf0 !important;
+}
+
+.nav-link.active-link {
+  color: #0dcaf0 !important;
+  font-weight: 600;
+}
+
+.nav-link.active-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 10%;
+  width: 80%;
+  height: 2px;
+  background: linear-gradient(90deg, #007bff, #6610f2);
+  border-radius: 10px;
+}
+
+/* Navbar buttons */
+.btn-danger, .btn-success {
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-danger:hover, .btn-success:hover {
+  transform: scale(1.05);
+}
+
+/* ===============================
+   🪄 ANIMATIONS & EFFECTS
+   =============================== */
+a {
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+a:hover {
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+/* Smooth fade-in effect for pages */
+.page-enter {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+.page-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}

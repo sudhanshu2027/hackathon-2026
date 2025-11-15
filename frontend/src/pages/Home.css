@@ -1,0 +1,118 @@
+.home-container {
+  padding-top: 100px;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #101022, #0d0d15 70%);
+  color: #f1f1f1;
+  text-align: center;
+  animation: fadeIn 1s ease-in;
+}
+
+/* Hero Section */
+.hero-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #007bff, #6610f2, #ff0080);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 200%;
+  animation: text-gradient 4s linear infinite;
+}
+
+.hero-subtitle {
+  font-size: 1.1rem;
+  color: #ccc;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Button */
+.btn-glow {
+  background: linear-gradient(90deg, #6610f2, #007bff);
+  border: none;
+  color: white;
+  padding: 12px 26px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 50px;
+  box-shadow: 0 0 15px rgba(0, 123, 255, 0.5);
+  transition: all 0.3s ease;
+}
+
+.btn-glow:hover {
+  background: linear-gradient(90deg, #007bff, #6610f2);
+  box-shadow: 0 0 25px rgba(102, 16, 242, 0.7);
+  transform: translateY(-2px);
+}
+
+/* Glass Section */
+.glass-card {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 900px;
+  margin: 0 auto;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+.section-heading {
+  color: #00b4d8;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.info-item {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.info-item:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-5px);
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.3);
+}
+
+.info-icon {
+  font-size: 2rem;
+  color: #00b4d8;
+  margin-bottom: 10px;
+}
+
+.footer {
+  margin-top: 70px;
+  color: #888;
+  font-size: 0.9rem;
+}
+
+.footer strong {
+  color: #0dcaf0;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes text-gradient {
+  0% { background-position: 0%; }
+  100% { background-position: 200%; }
+}
